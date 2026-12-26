@@ -24,7 +24,7 @@ For harassment reports, court, HR, school or police files, the free script is no
 
 **[ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/discord-chat-to-pdf/)** does that in the browser (nothing is uploaded): numbered transcript, cover sheet, page "x of y", SHA-256 of the original export. Also supports WhatsApp, Telegram, Messenger, Instagram, Slack, Google Chat, LINE and KakaoTalk. Preview free, €9 one-time for the full PDF.
 
-See also: [sms-backup-to-pdf](https://github.com/martincrescenzo-dotcom/sms-backup-to-pdf) (Android texts), [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf).
+See also: [instagram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/instagram-chat-to-pdf) (Instagram and Messenger), [sms-backup-to-pdf](https://github.com/martincrescenzo-dotcom/sms-backup-to-pdf) (Android texts), [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf).
 
 ## License
 
